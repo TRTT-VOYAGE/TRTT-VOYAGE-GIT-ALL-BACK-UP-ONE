@@ -26,7 +26,8 @@ The relationship to the central discovery registry is **`registry_member` only**
 | Source-level dependencies | NOT VERIFIED | No dependency edges are asserted by this membership record. |
 | API integration | NOT VERIFIED | No API call-site or contract evidence is asserted. |
 | Runtime / deployment | NOT TESTED | No runtime probe or deployment validation was performed. |
-| Manifest validator workflow | PASS | [PR #6](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE/pull/6) merged at `88d62909eef30d5c05b9bd405c7a36efa51baf75`; post-merge runs [#51334401741](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE/actions/runs/51334401741) and [#51335745391](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE/actions/runs/51335745391) succeeded. |\n| Backup integrity / restore | NOT TESTED | The metadata validator does not read, create, upload, restore or verify backup contents. |
+| Manifest validator workflow | PASS | [PR #6](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE/pull/6) merged at `88d62909eef30d5c05b9bd405c7a36efa51baf75`; post-merge runs [#51334401741](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE/actions/runs/51334401741) and [#51335745391](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE/actions/runs/51335745391) succeeded. |
+| Backup integrity / restore | NOT TESTED | The metadata validator does not read, create, upload, restore or verify backup contents. |
 
 ## Governance
 
